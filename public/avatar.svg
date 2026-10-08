@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="이득화 캐릭터 일러스트">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbeafe"/>
+      <stop offset="1" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <clipPath id="circle"><circle cx="200" cy="200" r="200"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="400" height="400" fill="url(#bg)"/>
+    <circle cx="90" cy="80" r="46" fill="#fff" opacity=".45"/>
+    <circle cx="330" cy="130" r="26" fill="#fff" opacity=".4"/>
+    <!-- blazer -->
+    <path d="M30 400 C34 330 90 305 150 296 L250 296 C310 305 366 330 370 400 Z" fill="#a8a79f" stroke="#2b2b30" stroke-width="5" stroke-linejoin="round"/>
+    <!-- turtleneck -->
+    <path d="M150 296 L158 262 H242 L250 296 C230 318 170 318 150 296 Z" fill="#1f1f24" stroke="#2b2b30" stroke-width="5" stroke-linejoin="round"/>
+    <!-- lapels -->
+    <path d="M150 296 L190 392 L120 400 M250 296 L210 392 L280 400" fill="none" stroke="#2b2b30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M150 296 L190 392 L120 400 L60 400 C70 350 100 318 150 296 Z M250 296 L210 392 L280 400 L340 400 C330 350 300 318 250 296 Z" fill="#b9b8b0" opacity=".9"/>
+    <!-- neck -->
+    <path d="M168 240 H232 V266 C216 276 184 276 168 266 Z" fill="#eec3a6" stroke="#2b2b30" stroke-width="5" stroke-linejoin="round"/>
+    <!-- ears -->
+    <ellipse cx="128" cy="196" rx="12" ry="20" fill="#f6d5bd" stroke="#2b2b30" stroke-width="5"/>
+    <ellipse cx="272" cy="196" rx="12" ry="20" fill="#f6d5bd" stroke="#2b2b30" stroke-width="5"/>
+    <!-- face -->
+    <path d="M200 112 C250 112 274 150 274 196 C274 244 240 276 200 276 C160 276 126 244 126 196 C126 150 150 112 200 112 Z" fill="#f8d9c2" stroke="#2b2b30" stroke-width="5" stroke-linejoin="round"/>
+    <!-- hair -->
+    <path d="M124 190 C112 108 160 72 206 74 C258 74 292 112 276 190 C270 160 256 138 232 126 C206 150 160 150 138 166 C132 172 127 180 124 190 Z" fill="#1d1d22" stroke="#2b2b30" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M170 92 C190 84 216 84 236 92" fill="none" stroke="#4a4a55" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+    <path d="M150 150 C170 142 190 134 214 124 M186 148 C200 142 214 138 232 130" fill="none" stroke="#4a4a55" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <!-- brows -->
+    <path d="M148 172 Q170 162 190 170 M210 170 Q230 162 252 172" fill="none" stroke="#1d1d22" stroke-width="6" stroke-linecap="round"/>
+    <!-- glasses -->
+    <circle cx="170" cy="200" r="27" fill="#fff" fill-opacity=".25" stroke="#2b2b30" stroke-width="5"/>
+    <circle cx="230" cy="200" r="27" fill="#fff" fill-opacity=".25" stroke="#2b2b30" stroke-width="5"/>
+    <path d="M197 198 Q200 193 203 198 M143 196 L128 190 M257 196 L272 190" fill="none" stroke="#2b2b30" stroke-width="5" stroke-linecap="round"/>
+    <!-- eyes -->
+    <ellipse cx="170" cy="200" rx="6" ry="8" fill="#1d1d22"/>
+    <ellipse cx="230" cy="200" rx="6" ry="8" fill="#1d1d22"/>
+    <circle cx="172" cy="197" r="2.2" fill="#fff"/>
+    <circle cx="232" cy="197" r="2.2" fill="#fff"/>
+    <path d="M155 188 L165 180" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+    <!-- nose, mouth, blush -->
+    <path d="M198 218 Q194 234 202 236" fill="none" stroke="#c98f76" stroke-width="4" stroke-linecap="round"/>
+    <path d="M178 250 Q200 270 222 250" fill="#fff" stroke="#2b2b30" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="150" cy="238" rx="14" ry="8" fill="#f4a0a0" opacity=".45"/>
+    <ellipse cx="250" cy="238" rx="14" ry="8" fill="#f4a0a0" opacity=".45"/>
+  </g>
+</svg>

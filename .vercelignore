@@ -1,0 +1,11 @@
+# Never upload these to Vercel
+
+# Original documents: the resume PDF has personal data, the lecture PDFs must stay un-published (the site only serves blurred, watermarked images)
+docs/
+
+# Real ID photo extracted from the resume. The site uses the cartoon avatar instead; anything in public/ would be served at /photo.jpg
+public/photo.jpg
+
+node_modules
+dist
+*.local

@@ -1,0 +1,11 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+.vercel
+
+# Never publish: the resume PDF has personal data, the lecture PDFs are originals (the site only serves blurred, watermarked images of them)
+docs/
+
+# Real ID photo extracted from the resume (the site uses the cartoon avatar instead)
+public/photo.jpg
