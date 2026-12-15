@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { Suspense, lazy, useEffect, useState } from 'react'
 import { resume } from './data/resume'
 import { SEEN_KEY, initialPhase, nextPhase, phaseDuration, skipPhase } from './os/bootSequence'
 import type { Phase } from './os/bootSequence'
@@ -7,6 +7,9 @@ import HelloScreen from './os/HelloScreen'
 import LoginScreen from './os/LoginScreen'
 import Desktop from './os/Desktop'
 import { useViewport } from './os/useViewport'
+
+// three.js is only needed for the intro, so it loads as its own chunk.
+const LaptopIntro = lazy(() => import('./os/LaptopIntro'))
 
 const reducedMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches
 
@@ -44,6 +47,7 @@ export default function App() {
   }, [phase])
 
   switch (phase) {
+    case 'laptop': return <Suspense fallback={<div className="boot" />}><LaptopIntro onDone={() => setPhase('boot')} /></Suspense>
     case 'boot': return <BootScreen ms={ms ?? 0} />
     case 'hello': return <HelloScreen ms={ms ?? 0} />
     case 'login': return <LoginScreen name={resume.name} title={resume.title} onEnter={() => setPhase('desktop')} />

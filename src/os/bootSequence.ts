@@ -1,11 +1,11 @@
-export type Phase = 'boot' | 'hello' | 'login' | 'desktop'
+export type Phase = 'laptop' | 'boot' | 'hello' | 'login' | 'desktop'
 
 export const SEEN_KEY = 'mac-portfolio-seen'
 
-const ORDER: Phase[] = ['boot', 'hello', 'login', 'desktop']
+const ORDER: Phase[] = ['laptop', 'boot', 'hello', 'login', 'desktop']
 
 export function initialPhase(seenThisSession: boolean): Phase {
-  return seenThisSession ? 'desktop' : 'boot'
+  return seenThisSession ? 'desktop' : 'laptop'
 }
 
 export function nextPhase(p: Phase): Phase {

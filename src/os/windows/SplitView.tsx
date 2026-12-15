@@ -11,6 +11,8 @@ export interface SplitItem {
   /** Chip row under the facts; the placeholder shows while empty. Leave undefined to hide the row. */
   techStack?: string[]
   media?: ReactNode
+  /** Custom detail body. When set it replaces the default title/description/facts layout. */
+  content?: ReactNode
   action?: { label: string; href?: string; onClick?: () => void }
 }
 
@@ -47,6 +49,7 @@ export default function SplitView({ groups }: { groups: SplitGroup[] }) {
       </nav>
       <div className="pane" key={item.id}>
         <button type="button" className="back" onClick={() => setDetailOpen(false)}>‹ {item.kind}</button>
+        {item.content ? <div className="detail-custom">{item.content}</div> : <>
         {item.media && <div className="detail-media">{item.media}</div>}
         <div className="detail-info">
           <p className="kind">{item.kind}</p>
@@ -62,6 +65,7 @@ export default function SplitView({ groups }: { groups: SplitGroup[] }) {
             ? <a className="detail-action" href={item.action.href} target="_blank" rel="noreferrer">{item.action.label}</a>
             : <button type="button" className="detail-action" onClick={item.action.onClick}>{item.action.label}</button>)}
         </div>
+        </>}
       </div>
     </div>
   )

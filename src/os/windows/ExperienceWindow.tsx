@@ -2,12 +2,6 @@ import { resume } from '../../data/resume'
 
 export default function ExperienceWindow() {
   return (
-    <>
-    <header className="profile">
-      <h2>{resume.name}</h2>
-      <p>{resume.title}</p>
-      <p className="contact">{[resume.contact.email, resume.contact.phone].filter(Boolean).join(' · ')}</p>
-    </header>
     <ol className="exp-list">
       {resume.experience.map((e) => (
         <li key={e.period}>
@@ -19,6 +13,5 @@ export default function ExperienceWindow() {
         </li>
       ))}
     </ol>
-    </>
   )
 }

@@ -4,12 +4,13 @@ import { initialPhase, nextPhase, phaseDuration, skipPhase } from './bootSequenc
 const normal = { reduced: false, narrow: false }
 
 describe('boot sequence', () => {
-  test('a returning visitor starts at the desktop, a new one at boot', () => {
+  test('a returning visitor starts at the desktop, a new one at the closed laptop', () => {
     expect(initialPhase(true)).toBe('desktop')
-    expect(initialPhase(false)).toBe('boot')
+    expect(initialPhase(false)).toBe('laptop')
   })
 
-  test('nextPhase walks boot, hello, login, desktop and stays at desktop', () => {
+  test('nextPhase walks laptop, boot, hello, login, desktop and stays at desktop', () => {
+    expect(nextPhase('laptop')).toBe('boot')
     expect(nextPhase('boot')).toBe('hello')
     expect(nextPhase('hello')).toBe('login')
     expect(nextPhase('login')).toBe('desktop')
@@ -23,7 +24,8 @@ describe('boot sequence', () => {
     expect(skipPhase('desktop')).toBe('desktop')
   })
 
-  test('login and desktop have no timer', () => {
+  test('laptop, login and desktop have no timer', () => {
+    expect(phaseDuration('laptop', normal)).toBeNull()
     expect(phaseDuration('login', normal)).toBeNull()
     expect(phaseDuration('desktop', normal)).toBeNull()
   })

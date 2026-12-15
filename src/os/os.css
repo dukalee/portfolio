@@ -28,7 +28,7 @@ html.modal-open { overflow: hidden; }
 
 /* Hello */
 .hello { background: radial-gradient(circle at 50% 40%, #1c1c2e, #000 70%); }
-.hello-svg { width: min(640px, 90vw); height: auto; overflow: visible; }
+.hello-svg { width: min(900px, 90vw); height: auto; overflow: visible; }
 .hello-svg text { font-family: 'Snell Roundhand', 'Apple Chancery', 'Brush Script MT', 'Segoe Script', cursive; font-size: 170px; font-style: italic; fill: transparent; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw var(--hello-ms, 2400ms) ease-in-out forwards; }
 @keyframes draw { 0% { stroke-dashoffset: 900; fill: transparent; } 70% { stroke-dashoffset: 0; fill: transparent; } 100% { stroke-dashoffset: 0; fill: #fff; } }
 
