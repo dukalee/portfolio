@@ -9,3 +9,6 @@ docs/
 
 # Real ID photo extracted from the resume (the site uses the cartoon avatar instead)
 public/photo.jpg
+
+# Brainstorming visual companion scratch files
+.superpowers/
